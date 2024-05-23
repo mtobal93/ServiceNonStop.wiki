@@ -17,7 +17,12 @@
 * Update their review on a company.
 * Delete their review from a company.
 
+## Images
+* View all images associated with a company or their company.
+* Add an image to a company they have reviewed or to their company.
+* Remove their images from a company or their company.
 
 
-
-
+## Search & Filter
+* Search by category, price, and name.
+* View the results of their search.
