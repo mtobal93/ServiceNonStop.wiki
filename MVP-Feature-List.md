@@ -31,4 +31,4 @@
 * View company's location on Google Maps.
 
 ## Bonus: Request Service
-* User should be able to request from a company.
+* User should be able to request service from a company.
