@@ -28,7 +28,7 @@
 * View the results of their search.
 
 ## Bonus: Google Maps
-* View company's location on Google Maps
+* View company's location on Google Maps.
 
 ## Bonus: Request Service
-* Place a work order for services
+* User should be able to request from a company.
