@@ -27,4 +27,8 @@
 * Search by category, price, and name.
 * View the results of their search.
 
-## 
+## Bonus: Google Maps
+* View company's location on Google Maps
+
+## Bonus: Request Service
+* Place a work order for services
