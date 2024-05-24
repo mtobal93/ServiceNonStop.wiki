@@ -26,3 +26,5 @@
 ## Search & Filter
 * Search by category, price, and name.
 * View the results of their search.
+
+## 
