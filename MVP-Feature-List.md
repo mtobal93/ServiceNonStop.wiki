@@ -6,16 +6,16 @@
 # Users should be able to...
 
 ## Companies
-* View all companies on the platform.
-* Add their own companies to the platform.
-* Update their company's information on the platform.
-* Delete their company from the platform.
+* View all companies
+* Add their own companies
+* Update their company's information
+* Delete their company
 
 ## Reviews
 * View all reviews on a company.
 * Add a review to a company.
 * Update their review on a company.
-* Delete their review from a company.
+* Delete their review on a company.
 
 ## Images
 * View all images associated with a company or their company.
