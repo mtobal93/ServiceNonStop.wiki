@@ -90,8 +90,8 @@ Returns the information about a user by ID.
         "first_name": "John",
         "last_name": "Doe",
         "email": "john.doe@gmail.com",
-        "city": "San Francisco",
-        "state": "CA",
+        "city": "New York",
+        "state": "NY",
         "num_images": int: aggregate,
         "num_reviews": int: aggregate,
         "created_at": "2024-10-17 22:45:32",
@@ -111,5 +111,74 @@ Returns the information about a user by ID.
     ```json
     {
       "message": "User couldn't be found"
+    }
+    ```
+
+### Log In a User
+
+Logs in a current user with valid credentials and returns the current user's
+information.
+
+- **Require Authentication:** false
+- **Request**
+
+  - **Method:** `POST`
+  - **URL:** `/api/auth/login`
+  - **Headers:**
+    - **Content-Type:** application/json
+  - **Body:**
+
+    ```json
+    {
+      "email": "john.smith@gmail.com",
+      "password": "secret password"
+    }
+    ```
+
+- **Successful Response**
+
+  - **Status Code:** 200
+  - **Headers:**
+    - **Content-Type:** application/json
+  - **Body:**
+
+    ```json
+    {
+      "user": {
+        "id": 1,
+        "first_name": "John",
+        "last_name": "Doe",
+        "email": "john.doe@gmail.com"
+      }
+    }
+    ```
+
+- **Error Response:** Invalid credentials
+
+  - **Status Code:** 401
+  - **Headers:**
+    - **Content-Type:** application/json
+  - **Body:**
+
+    ```json
+    {
+      "message": "Invalid credentials"
+    }
+    ```
+
+- **Error response:** Body validation errors
+
+  - **Status Code:** 400
+  - **Headers:**
+    - **Content-Type:** application/json
+  - **Body:**
+
+    ```json
+    {
+      "message": "Bad Request", //
+      "errors": {
+        "email": "Email is required",
+        "password": "Password is required"
+      }
     }
     ```
