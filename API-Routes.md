@@ -41,6 +41,75 @@ correct role(s) or permission(s).
 
 Returns the information about the current user that is logged in.
 
-- Require Authentication: true
-- Request
-  Methods: `GET`
+- **Require Authentication:** true
+- **Request**
+
+  - **Methods:** `GET`
+  - **URL:** `/api/auth/user`
+  - **Body:** none
+
+- **Successful Response:** ( If there is a logged in user )
+  - **Status Code:** 200
+  - **Headers:**
+    - **Content-Type:** application/json
+  - **Body:**
+
+    ```json
+    {
+      "user": {
+        "id": 1,
+        "first_name": "John",
+        "last_name": "Doe",
+        "email": "john.doe@gmail.com"
+      }
+    }
+    ```
+
+### Get User by ID
+
+Returns the information about a user by ID.
+
+- **Require Authentication:** false
+- **Request**
+
+  - **Method:** `GET`
+  - **URL:** `/api/users/<int:id>`
+  - **Body:** none
+
+- **Successful Response:** ( if the user with a matching ID exists )
+
+  - **Status Code:** 200
+  - **Headers:**
+    - **Content-Type:** application/json
+  - **Body:**
+
+    ```json
+    {
+      "user": {
+        "id": 1,
+        "first_name": "John",
+        "last_name": "Doe",
+        "email": "john.doe@gmail.com",
+        "city": "San Francisco",
+        "state": "CA",
+        "num_images": int: aggregate,
+        "num_reviews": int: aggregate,
+        "created_at": "2024-10-17 22:45:32",
+        "updated_at": "2024-10-17 22:45:32"
+      }
+    }
+    ```
+
+
+- **Error Response:** Couldn't find a User with specified ID
+
+  - **Status Code:** 404
+  - **Headers:**
+    - **Content-Type:** application/json
+  - **Body:**
+
+    ```json
+    {
+      "message": "User couldn't be found"
+    }
+    ```
