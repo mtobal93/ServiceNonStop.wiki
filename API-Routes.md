@@ -180,7 +180,7 @@ information.
 
         ```json
         {
-            "message": "Bad Request", //
+            "message": "Bad Request",
             "errors": {
                 "email": "Email is required",
                 "password": "Password is required"
