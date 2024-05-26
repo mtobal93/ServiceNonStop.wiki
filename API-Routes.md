@@ -246,7 +246,8 @@ user's information.
         {
             "message": "User already exists",
             "errors": {
-                "email": "User with that email already exists"
+                "email": "User with that email already exists",
+                "username": "Username already exist"
             }
         }
         ```
@@ -262,7 +263,6 @@ user's information.
         {
             "message": "Bad Request",
             "errors": {
-                "username": "Username already exist",
                 "email": "Invalid email",
                 "first_name": "First Name is required",
                 "last_name": "Last Name is required",
