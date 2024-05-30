@@ -150,7 +150,7 @@ After signing up, the modal should switch to a Welcome screen, prompting the use
       - Edit photos
       - Submit button labeled "Update Review"
       - Cancel button that clears all fields
-      - Submit button that submits the form and redirects me to my updated review on the business page
+      - Submit button that submits the form and redirects me to my updated review on the company page
     - If I click "Delete," I want to be prompted with a modal to confirm my deletion of the review, including a subheader explaining that this will delete images as well.
 
 ## **Images**
