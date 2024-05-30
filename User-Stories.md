@@ -10,7 +10,7 @@ As a user visiting the home page ('/'), whether signed in or not, I want to:
 
 If I am not signed in, there should be login and sign-up buttons that open modals. If I am signed in, I should see an icon for accessing and editing my profile and a notification icon.
 
-## **User Actions - Not Logged In**
+**User Actions - Not Logged In**
 
 As a user who is not signed in and on any page of the website, I want to see two buttons in the header from the home page:
 
@@ -26,7 +26,7 @@ After signing up, the modal should switch to a Welcome screen, prompting the use
 - If the user selects "Upload a Photo," a small image upload modal should appear.
 - Clicking "Save and Continue" or "Skip" should redirect the user back to the index page.
 
-## **User Actions - Logged In**
+**User Actions - Logged In**
 
 - As a user, from any page on the site, I should be able to click my profile picture in the upper right corner of the header and from that dropdown, either select "About Me" or "Log Out."
   - If I select "About Me," I should be redirected to a page displaying my profile picture, name (with last name initial), location, number of work orders, number of reviews, and number of photos.
@@ -39,7 +39,7 @@ After signing up, the modal should switch to a Welcome screen, prompting the use
 
 ## **Companies**
 
-Users should be able to view a company:
+**Users should be able to view a company:**
 
 - As a user, when I select a company page, I want to be redirected to that page and view:
   - Within the photo header:
@@ -68,7 +68,7 @@ Users should be able to view a company:
     - Phone number
     - "Get Directions" with address
 
-Users should be able to add a company if signed in:
+**Users should be able to add a company if signed in:**
 
 - As a signed-in user, there should be an "Add a Company" link in the "Get Started" dropdown, which redirects to the Add a Company form with the following fields:
   - Company Name
@@ -91,7 +91,7 @@ Users should be able to add a company if signed in:
   - "Cancel" Button
     - When clicked, all fields are cleared
 
-Users should be able to edit and delete their own created company:
+**Users should be able to edit and delete their own created company:**
 
 - As a signed-in user, there should be a "Manage Company" link in the "Get Started" dropdown, which redirects to the Manage Company's page with a card for each comapny, including Edit and Delete buttons.
   - When I click on "Edit," I am redirected to an Edit Company page with a form that says "Update Company" and the following fields:
