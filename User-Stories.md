@@ -54,7 +54,6 @@ After signing up, the modal should switch to a Welcome screen, prompting the use
     - "Location & Hours" section:
       - Map snapshot with address and "Get Directions" button
       - The Company's business hours, separated by day of the week
-    - "Amenities and More" or "Services Offered" section
     - "Reviews" section with reviews sorted chronologically, including:
       - Reviewer's photo
       - First and last name
