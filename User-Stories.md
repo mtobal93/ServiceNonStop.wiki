@@ -53,7 +53,7 @@ After signing up, the modal should switch to a Welcome screen, prompting the use
     - "About the Company" section with the Company's description
     - "Location & Hours" section:
       - Map snapshot with address and "Get Directions" button
-      - Business hours separated by day of the week
+      - The Company's business hours, separated by day of the week
     - "Amenities and More" or "Services Offered" section
     - "Reviews" section with reviews sorted chronologically, including:
       - Reviewer's photo
@@ -115,3 +115,94 @@ After signing up, the modal should switch to a Welcome screen, prompting the use
     - "Cancel" Button
       - When clicked, all fields are cleared
   - When I click on "Delete," I am prompted with a modal to confirm the deletion of the company.
+
+## **Reviews**
+
+**Users should be able to view all reviews on a business:**
+
+- As a user, whether logged in or not, when I navigate to a specific company's page, I want to see all reviews for the company listed from most recent to least recent. Each review should include:
+  - Author's name
+  - Author's location
+  - Author's profile picture
+  - Star rating (Tools)
+  - Review date
+  - Review text
+  - Review images
+  - Reaction buttons (e.g., helpful, thanks, love this, oh no)
+
+**Users should be able to write reviews for Companies:**
+
+- As a user, there should be a "Write a Review" button on a company page just below the photo header. When I click on it, I want to be redirected to a page with a form containing:
+  - Star rating (Tools)
+  - Review text
+  - Attach photos (only if logged in)
+  - Submit button labeled "Post Review"
+  - If I click "Post Review":
+    - If I am not signed in, I want to be prompted with a Log In modal before my review can be posted.
+    - If I am signed in, I want my review to post and then be redirected to the Company's page at the anchor point for my review.
+
+**Users should be able to edit and delete their own reviews:**
+
+- As a signed-in user, I should have a profile button dropdown. When I click on the "About Me" option, I want to be redirected to my profile page where I can view my public profile. When I click on "My Reviews," I should be:
+  - Redirected to a page listing all my reviews with "Edit" and "Delete" buttons for each review.
+    - If I click "Edit," I want to be redirected to an "Edit Review" page with a form labeled "Update Review" containing:
+      - Star rating (Tools)
+      - Review text
+      - Edit photos
+      - Submit button labeled "Update Review"
+      - Cancel button that clears all fields
+      - Submit button that submits the form and redirects me to my updated review on the business page
+    - If I click "Delete," I want to be prompted with a modal to confirm my deletion of the review, including a subheader explaining that this will delete images as well.
+
+## **Images**
+
+**Users should be able to view all images on a company:**
+
+- As a user, whether logged in or not, when I navigate to a specific company page and click on "See All Photos" within the Photo Header, I want a modal to pop up displaying all images for the company, sorted from most recently added to least recently.
+
+**Users should be able to add images for company:**
+
+- As a user, there should be an "Add Photos" button in the top right corner of the company's photo modal.
+  - When clicked, this button should redirect me to a page where:
+    - There is a header with the company name and an "Add Photos" header.
+    - Below this header, there is a link to view all photos.
+    - I can browse the files on my current device and add an image. (Need to implement functionality for uploading images from the device.)
+    - If at least one image is added to the upload queue, a thumbnail of that image will appear, including a delete icon to remove the image if desired.
+    - To add more images, the browse button is located in the lower left corner, and the upload button is in the bottom right.
+      - If I am not logged in, a login modal will appear.
+      - If I am logged in, I will be redirected back to the company's photos page after adding photos.
+
+**Users should be able to add images to reviews:**
+
+- As a signed-in user, while writing or editing a review:
+  - The review page should have an "Attach Photos" button below the review text.
+    - Upon clicking this button, I can browse the files on my current device and add an image. (Need to implement functionality for uploading images from the device.)
+    - If at least one image is added to the upload queue, a thumbnail of that image will appear, including a delete icon to remove the image if desired (this delete icon will not trigger a confirmation modal).
+    - To add more images, the browse button is located in the lower left corner, and the upload button is in the bottom right.
+    - After uploading, I will be redirected back to the company page at the anchor point for my review.
+
+**Users should be able to delete their own uploaded images:**
+
+- As a signed-in user, there should be a profile button dropdown. When I click on the "About Me" option, I should be redirected to my profile page where I can view my public profile. When I click on "My Photos," I should:
+  - Be redirected to a page similar to the All Images page, listing all my photos with a delete button for each photo.
+    - If I click on "Delete," I want to be prompted with a modal to confirm the deletion of the photo.
+    - The modal will close upon deletion.
+
+## **Searches and Filters**
+
+**Users should be able to search by name, category, and filter by price:**
+
+- As a user, I want to be able to type in a search bar or select categories to find matching companies. 
+  - From the search results page, I want to be able to filter by Price, and Category in the left sidebar, and the page will refresh with the appropriate filters.
+  - In the main body of the results, I want to see individual company cards that include:
+    - A picture, the name, average stars, number of reviews, tags, and the most recent review. When I click anywhere on the card, I want to be redirected to the company's page.
+  - The main body should display at most 10 cards by default, with page navigation buttons for more results.
+
+## **Bonus: Google Maps**
+
+**Users should be able to see business locations on Google Maps.**
+
+- As a user, when I am on a business page, I should be able to see:
+  - A small Google Maps map with a waypoint for the business, located to the left of the business hours.
+    - Below this map, the business address will be displayed.
+    - (Optional) A "Get Directions" button that, when clicked, redirects me to Google Maps
