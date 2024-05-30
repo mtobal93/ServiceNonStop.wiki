@@ -197,7 +197,7 @@ After signing up, the modal should switch to a Welcome screen, prompting the use
     - A picture, the name, average stars, number of reviews, tags, and the most recent review. When I click anywhere on the card, I want to be redirected to the company's page.
   - The main body should display at most 10 cards by default, with page navigation buttons for more results.
 
-## **Bonus: Request Service / Bookings**
+## **Bonus: Request Services / Bookings**
 
 **Users should be able to view Requested Services:**
 
