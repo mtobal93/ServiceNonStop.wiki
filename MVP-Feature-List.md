@@ -28,7 +28,7 @@
 * View the results of their search.
 
 
-## Bonus: Request Service
+## Bonus: Bookings
 * Users should be able to view all of their booked services.
 * Users should be able to create a booking for a service.
 * Users should be able to update their booked services.
