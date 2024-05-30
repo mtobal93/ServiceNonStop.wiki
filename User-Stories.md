@@ -202,7 +202,7 @@ After signing up, the modal should switch to a Welcome screen, prompting the use
 
 **Users should be able to see business locations on Google Maps.**
 
-- As a user, when I am on a business page, I should be able to see:
+- As a user, when I am on a company page, I should be able to see:
   - A small Google Maps map with a waypoint for the business, located to the left of the business hours.
     - Below this map, the business address will be displayed.
     - (Optional) A "Get Directions" button that, when clicked, redirects me to Google Maps
