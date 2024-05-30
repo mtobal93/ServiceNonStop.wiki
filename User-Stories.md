@@ -49,7 +49,7 @@ After signing up, the modal should switch to a Welcome screen, prompting the use
     - Current day's business hours
     - "See all Photos" button, which opens a modal displaying all photos in a card format with an "Add Photos" button.
   - Within the main body on the left, there will be:
-    - "Write a Review," "Add Photo," and "Share" buttons
+    - "Write a Review," "Request Service," "Add Photo," and "Share" buttons
     - "About the Company" section with the Company's description
     - "Location & Hours" section:
       - Map snapshot with address and "Get Directions" button
