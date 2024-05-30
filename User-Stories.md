@@ -197,6 +197,51 @@ After signing up, the modal should switch to a Welcome screen, prompting the use
     - A picture, the name, average stars, number of reviews, tags, and the most recent review. When I click anywhere on the card, I want to be redirected to the company's page.
   - The main body should display at most 10 cards by default, with page navigation buttons for more results.
 
+## **Bonus: Request Service / Bookings**
+
+**Users should be able to view Requested Services:**
+
+* As a signed-in user, I should have a profile button dropdown. When I click on the "About Me" option, I want to be redirected to my profile page where I can view my public profile. When I click on "My Requested Services,” I should be able to view all services I have requested.
+
+**Users should be able to add a Request Service if signed in:**
+
+* As a user, there should be a “Request Service”  button on a company page just below the photo header. When I click on it, I want to be redirected to a page with a form containing:
+
+    * User Name
+    * Address
+    * City
+    * State
+    * Zip/Postal Code
+    * Description
+    * Urgency Dropdown
+    * Email
+    * Phone Number
+    * “Request Service” Submit Button
+        * When clicked, the form submits and redirects to the Company page
+    * "Cancel" Button
+        * When clicked, all fields are cleared
+
+**Users should be able to edit and delete their Requested Services:**
+
+* As a signed-in user, I should have a profile button dropdown. When I click on the "About Me" option, I want to be redirected to my profile page where I can view my public profile. When I click on "My Requested Services,” I should be:
+    * Redirected to a page listing all my Requested Services with "Edit" and "Delete" buttons for each review.
+        * If I click "Edit," I want to be redirected to an "Edit Requested Service Page” page with a form labeled "Update Requested Service” containing:
+
+            * User Name
+            * Address
+            * City
+            * State
+            * Zip/Postal Code
+            * Description
+            * Urgency Dropdown
+            * Email
+            * Phone Number
+            * Submit button labeled "Update Requested Service”
+            * Cancel button that clears all fields
+            * Submit button that submits the form and redirects me to my updated Requested Service on my Requested Services listing page
+        * If I click "Delete," I want to be prompted with a modal to confirm my deletion of the Requested Service.
+
+
 ## **Bonus: Google Maps**
 
 **Users should be able to see business locations on Google Maps.**
