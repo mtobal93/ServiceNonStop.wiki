@@ -27,8 +27,13 @@
 * Search by category, price, and name.
 * View the results of their search.
 
-## Bonus: Google Maps
-* View company's location on Google Maps.
 
 ## Bonus: Request Service
-* User should be able to request service from a company.
+* Users should be able to view all of their booked services.
+* Users should be able to create a booking for a service.
+* Users should be able to update their booked services.
+* Users should be able to delete their bookings.
+
+
+## Bonus: Google Maps
+* View company's location on Google Maps.
