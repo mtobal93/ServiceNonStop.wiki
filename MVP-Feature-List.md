@@ -23,7 +23,7 @@
 * Remove their images from a company or their company.
 
 
-## Search & Filter
+## Searches & Filters
 * Search by category, price, and name.
 * View the results of their search.
 
