@@ -118,7 +118,7 @@ After signing up, the modal should switch to a Welcome screen, prompting the use
 
 ## **Reviews**
 
-**Users should be able to view all reviews on a business:**
+**Users should be able to view all reviews on a company:**
 
 - As a user, whether logged in or not, when I navigate to a specific company's page, I want to see all reviews for the company listed from most recent to least recent. Each review should include:
   - Author's name
@@ -128,7 +128,6 @@ After signing up, the modal should switch to a Welcome screen, prompting the use
   - Review date
   - Review text
   - Review images
-  - Reaction buttons (e.g., helpful, thanks, love this, oh no)
 
 **Users should be able to write reviews for Companies:**
 
